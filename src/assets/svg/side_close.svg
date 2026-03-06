@@ -1,0 +1,25 @@
+<svg width="32" height="80" viewBox="0 0 32 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="0" y="0" width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(10.87px);clip-path:url(#bgblur_0_149_53168_clip_path);height:100%;width:100%"></div></foreignObject><g id="Frame 1142813741" data-figma-bg-blur-radius="21.7463">
+<path d="M32 0H10C4.47715 0 0 4.47715 0 10V70C0 75.5228 4.47715 80 10 80H32V0Z" fill="url(#paint0_linear_149_53168)" fill-opacity="0.7"/>
+<g id="&#228;&#184;&#137;&#232;&#167;&#146;">
+<g id="&#231;&#188;&#150;&#231;&#187;&#132;">
+<g id="&#231;&#159;&#169;&#229;&#189;&#162; 3" filter="url(#filter0_f_149_53168)">
+<path d="M21 40L11 49V44.5L16 40L11 35.499V31L21 40Z" fill="#5CE4FF"/>
+</g>
+<path id="&#231;&#159;&#169;&#229;&#189;&#162; 3&#229;&#164;&#135;&#228;&#187;&#189;" d="M21 40L11 49V44.5L16 40L11 35.499V31L21 40Z" fill="#5CE4FF"/>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="bgblur_0_149_53168_clip_path" transform="translate(0 0)"><path d="M32 0H10C4.47715 0 0 4.47715 0 10V70C0 75.5228 4.47715 80 10 80H32V0Z"/>
+</clipPath><filter id="filter0_f_149_53168" x="8.56442" y="28.5644" width="14.8712" height="22.8712" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1.21779" result="effect1_foregroundBlur_149_53168"/>
+</filter>
+<linearGradient id="paint0_linear_149_53168" x1="32" y1="49.5" x2="-1.90735e-06" y2="49.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#091529"/>
+<stop offset="1" stop-color="#1F498F"/>
+</linearGradient>
+</defs>
+</svg>

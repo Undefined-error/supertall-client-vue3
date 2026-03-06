@@ -1,0 +1,35 @@
+#model_container>canvas{
+    width: 100% !important;
+    height: 100% !important;
+}
+// .canvas_loading_text{
+//     line-height: unset;
+//     text-align: center;
+//     font-size: 150px;
+//     position: absolute;
+//     bottom: 0;
+//     left: 50%;
+//     transform: translate(-50%, -100%);
+// }
+.loading_box{
+    position: fixed;
+    bottom: 50%;
+    left: 50%;
+    transform: translate(-50%, -100%);
+}
+.canvas_loading_text{
+    position: relative;
+    font-family: SourceHanSansCN;
+    font-weight: bold;
+    color:#5EE7DF;
+    transition: all 1.5s;
+    font-size: 480px;
+}
+.canvas_loading_text::before{
+    content: attr(data-text);
+    position: absolute;
+    z-index: 10;
+    color:#B490CA;
+    mask:linear-gradient(to left, #B490CA, transparent );
+    -webkit-mask:linear-gradient(to left, #B490CA, transparent );
+}

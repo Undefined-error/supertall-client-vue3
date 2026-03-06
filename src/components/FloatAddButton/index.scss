@@ -1,0 +1,32 @@
+.float_add_button{
+  bottom: 5%;
+  right: 3%;
+  width: 49PX;
+  height: 49PX;
+  background-color: #0083ff;
+  border-radius: 8PX;
+  cursor: pointer;
+  &::before{
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 29PX;
+    height:6PX;
+    background-color: #ffffff;
+    border-radius: 8PX;
+  }
+  &::after{
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 6PX;
+    height: 29PX;
+    background-color: #ffffff;
+    border-radius: 8PX;
+  }
+
+}

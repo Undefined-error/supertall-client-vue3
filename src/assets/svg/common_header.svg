@@ -1,0 +1,48 @@
+<svg width="430" height="40" viewBox="0 0 430 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 1142813620" clip-path="url(#clip0_45_1573)">
+<g id="&#230;&#160;&#135;&#233;&#162;&#152;">
+<g id="&#230;&#160;&#135;&#233;&#162;&#152;&#232;&#131;&#140;&#230;&#153;&#175;">
+<path id="&#232;&#183;&#175;&#229;&#190;&#132; 2" fill-rule="evenodd" clip-rule="evenodd" d="M0 22.3106L14.2546 36.1242H21.1075L0 15.7241V22.3106V22.3106Z" fill="#0071FF" fill-opacity="0.701961"/>
+<path id="&#232;&#183;&#175;&#229;&#190;&#132; 2&#229;&#164;&#135;&#228;&#187;&#189; 2" opacity="0.7" fill-rule="evenodd" clip-rule="evenodd" d="M0 13.3084L23.7551 36.1241H51.8558L40.8403 25.2808H27.2468L0 0V13.3084V13.3084Z" fill="#0094D3"/>
+<path id="&#232;&#183;&#175;&#229;&#190;&#132; 3" fill-rule="evenodd" clip-rule="evenodd" d="M28.004 22.7319H42.0221L53.0651 33.5884H429.749V5.20472L9.00168 5.00014L28.004 22.7319V22.7319Z" fill="url(#paint0_linear_45_1573)"/>
+<path id="&#231;&#159;&#169;&#229;&#189;&#162;&#229;&#164;&#135;&#228;&#187;&#189; 10" fill-rule="evenodd" clip-rule="evenodd" d="M51.6051 36L56.5011 40H37.8961L33 36H51.6051ZM138.609 36L141.057 38H357.646L360.015 40H143.505H140.005H59.897L55.001 36H138.609Z" fill="#0094D3"/>
+<path id="&#231;&#159;&#169;&#229;&#189;&#162;&#229;&#164;&#135;&#228;&#187;&#189; 13" opacity="0.7" fill-rule="evenodd" clip-rule="evenodd" d="M387.829 38L390.397 40H363.395L361 38H387.829V38Z" fill="#0094D3"/>
+<path id="&#231;&#159;&#169;&#229;&#189;&#162;&#229;&#164;&#135;&#228;&#187;&#189; 14" opacity="0.4" fill-rule="evenodd" clip-rule="evenodd" d="M426.829 38L429.397 40H393.395L391 38H426.829V38Z" fill="#0094D3"/>
+<path id="&#232;&#183;&#175;&#229;&#190;&#132; 5" d="M4.79004 11L25.9277 30.7215H45.9505" stroke="#003051" stroke-width="1.5"/>
+<path id="&#232;&#183;&#175;&#229;&#190;&#132; 5&#229;&#164;&#135;&#228;&#187;&#189;" d="M46.7295 27H65.5522L69.3537 30.7215H156" stroke="#003051" stroke-width="1.5"/>
+<path id="&#232;&#183;&#175;&#229;&#190;&#132; 23" d="M36.9092 5L49.0017 15.724H109.101" stroke="#003051" stroke-width="1.5"/>
+</g>
+<g id="&#228;&#184;&#137;&#232;&#167;&#146;">
+<g id="&#231;&#188;&#150;&#231;&#187;&#132;">
+<g id="&#231;&#159;&#169;&#229;&#189;&#162;&#229;&#164;&#135;&#228;&#187;&#189; 2" opacity="0.5" filter="url(#filter0_f_45_1573)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M53 19L48 23.5V14.5L53 19V19Z" fill="#FD8B42"/>
+</g>
+<path id="&#231;&#159;&#169;&#229;&#189;&#162;&#229;&#164;&#135;&#228;&#187;&#189; 6" opacity="0.5" fill-rule="evenodd" clip-rule="evenodd" d="M53 19L48 23.5V14.5L53 19V19Z" fill="#FD8B42"/>
+<g id="&#231;&#159;&#169;&#229;&#189;&#162; 3" filter="url(#filter1_f_45_1573)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M51 23.5V28L61 19L51 10V14.5L56 19L51 23.5Z" fill="#FD8B42"/>
+</g>
+<path id="&#231;&#159;&#169;&#229;&#189;&#162; 3&#229;&#164;&#135;&#228;&#187;&#189;" fill-rule="evenodd" clip-rule="evenodd" d="M51 23.5V28L61 19L51 10V14.5L56 19L51 23.5Z" fill="#FD8B42"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_45_1573" x="45.5644" y="12.0644" width="9.87116" height="13.8712" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1.21779" result="effect1_foregroundBlur_45_1573"/>
+</filter>
+<filter id="filter1_f_45_1573" x="48.5644" y="7.56442" width="14.8712" height="22.8712" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1.21779" result="effect1_foregroundBlur_45_1573"/>
+</filter>
+<linearGradient id="paint0_linear_45_1573" x1="429.749" y1="5.40271" x2="20.8534" y2="5.40271" gradientUnits="userSpaceOnUse">
+<stop stop-color="#006DB0" stop-opacity="0.01"/>
+<stop offset="1" stop-color="#0051B0" stop-opacity="0.576471"/>
+</linearGradient>
+<clipPath id="clip0_45_1573">
+<rect width="430" height="40" fill="white"/>
+</clipPath>
+</defs>
+</svg>
